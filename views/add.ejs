@@ -1,0 +1,73 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add</title>
+</head>
+
+<body>
+    <div class="bg-black">
+        <a href="/">Go back to Home</a>
+        <div class="main w-full min-h-screen bg-zinc-900 text-white">
+            <div class="form p-10 ">
+                <form action="/add" method="POST">
+               
+                    <input value="<%= filename %>" name="previous" type="text"
+                        class="block mb-2 task-input border-2 border-zinc-600 bg-zinc-800 p-2 w-80 rounded-md  disabled:true"
+                        placeholder="Previosly saved title">
+                    <textarea   name=" newDetails"
+                        class="block mb-2 resize-none border-2 border-zinc-600 bg-zinc-800 p-2 w-80 rounded-md"
+                        placeholder="Write your task details"></textarea>
+                    <input type="submit" value="Update  details on task"
+                        class="bg-blue-600 p-2 rounded-md hover:bg-blue-800 cursor-pointer">
+                </form>
+            </div>
+        </div>
+</body>
+
+</html>
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-indigo-900 via-purple-700 to-pink-900 text-white">
+
+    <div class="bg-black p-4 shadow-lg">
+        <a href="/" class="text-yellow-300 hover:text-yellow-500 font-bold transition-all">Go back to Home</a>
+    </div>
+
+    <div class="main w-full min-h-screen flex items-center justify-center p-4">
+        <div class="form w-full sm:w-10/12 md:w-8/12 lg:w-6/12 xl:w-5/12 mx-auto bg-zinc-800 bg-opacity-90 backdrop-blur-md rounded-2xl shadow-2xl p-8">
+
+            <form action="/add" method="POST" class="space-y-6">
+
+                <input value="<%= filename %>" name="previous" type="text"
+                    class="block w-full border-2 border-yellow-500 bg-transparent text-yellow-200 p-3 rounded-md placeholder-yellow-400 focus:outline-none focus:ring-4 focus:ring-yellow-500 transition"
+                    placeholder="Previously saved title" disabled>
+
+                <textarea name="newDetails" rows="5"
+                    class="block w-full border-2 border-pink-400 bg-transparent text-pink-200 p-3 rounded-md resize-none placeholder-pink-400 focus:outline-none focus:ring-4 focus:ring-pink-500 transition"
+                    placeholder="Write your task details"></textarea>
+
+                <input type="submit" value="Update details on task"
+                    class="w-full bg-gradient-to-r from-yellow-400 to-red-500 text-indigo-900 font-bold p-3 rounded-lg hover:from-yellow-500 hover:to-red-600 shadow-lg transition-all cursor-pointer uppercase tracking-wide">
+
+            </form>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
